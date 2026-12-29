@@ -1,0 +1,6 @@
+{
+  "name": "똥 분리수거 대작전",
+  "description": "퇴비함, 변기통, 일반쓰레기통으로 배설물을 빠르게 분류하는 유쾌한 아케이드 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
